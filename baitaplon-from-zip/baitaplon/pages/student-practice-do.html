@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thực hành mô phỏng — TinHocPortal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23157a4a'/%3E%3Ctext x='32' y='44' font-size='34' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="student-practice" data-role="student" data-root="../">
+  <header id="site-nav"></header>
+  <main>
+    <div class="container-wide">
+      <div class="page-head">
+        <nav class="crumbs"><a href="student-dashboard.html">Bảng điều khiển</a> <span>›</span> <span>Thực hành phần mềm</span></nav>
+        <div class="flex-between">
+          <div>
+            <h1>Thực hành mô phỏng từng bước</h1>
+            <p class="lead">Làm theo hướng dẫn bên phải: bấm đúng nút trên giao diện mô phỏng để tiến bước. Bấm sai sẽ được chỉ dẫn ngay — không sợ hỏng máy.</p>
+          </div>
+          <div class="flex mono" style="gap:16px">
+            <span class="chip chip-ink" style="font-size:.9rem;padding:8px 14px">⏱ <b id="pd-timer">00:00</b></span>
+            <span class="chip chip-danger" style="font-size:.9rem;padding:8px 14px">✗ <b id="pd-mistakes">0</b> lần sai</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs mt-2" id="pd-tabs"></div>
+
+      <div class="grid" style="grid-template-columns:1fr 350px" id="pd-layout">
+        <div>
+          <div class="flex-between mb-2">
+            <select class="select" id="pd-practice" style="max-width:430px"></select>
+            <div class="flex">
+              <button class="btn btn-ghost btn-sm" id="pd-hint">💡 Gợi ý</button>
+              <button class="btn btn-ghost btn-sm" id="pd-reset">↺ Làm lại</button>
+            </div>
+          </div>
+          <div id="pd-sim"></div>
+        </div>
+        <aside>
+          <div class="card" style="position:sticky;top:calc(var(--nav-h) + 16px)">
+            <div class="card-title"><h3 id="pd-title" style="font-size:1rem">Hướng dẫn</h3><span class="chip chip-word" id="pd-count">0/0</span></div>
+            <p class="small muted" id="pd-desc"></p>
+            <div class="progress pg-excel mb-2"><span id="pd-bar" style="width:0%"></span></div>
+            <div id="pd-steps"></div>
+            <div id="pd-submit-zone"></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../js/seed.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/sim.js"></script>
+  <script src="../js/modules/student-practice.js"></script>
+</body>
+</html>

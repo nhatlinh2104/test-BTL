@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký — TinHocPortal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23157a4a'/%3E%3Ctext x='32' y='44' font-size='34' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="register" data-role="public" data-root="../" data-nav="none">
+  <div class="auth-wrap">
+    <aside class="auth-side">
+      <a class="brand" href="../index.html" style="color:#fff"><span class="brand-key">T▸</span><span>TinHocPortal<small style="color:#9aa3ba">CSE122 · Tin học đại cương</small></span></a>
+      <h1 class="mt-3" style="color:#fff;font-size:clamp(1.7rem,3vw,2.4rem)">Một tài khoản,<br>cả lộ trình tin học.</h1>
+      <ul class="check-list mt-2" style="color:#e8e4d8">
+        <li style="color:#e8e4d8">7 chương: văn phòng, hệ điều hành, mạng, an toàn, thuật toán</li>
+        <li style="color:#e8e4d8">Mô phỏng Word/Excel/PowerPoint bấm được từng nút</li>
+        <li style="color:#e8e4d8">Trắc nghiệm có giải thích từng câu</li>
+        <li style="color:#e8e4d8">Theo dõi tiến độ và điểm số theo chương</li>
+      </ul>
+      <p class="small auth-side-extra mt-2" style="color:#9aa3ba">Tài khoản mới mặc định là vai trò <b>Sinh viên</b>. Giảng viên và quản trị do quản trị viên cấp.</p>
+    </aside>
+    <main class="auth-main">
+      <div class="auth-card">
+        <span class="eyebrow">Đăng ký</span>
+        <h2 class="mt-1">Tạo tài khoản sinh viên</h2>
+        <form id="register-form" novalidate>
+          <div class="field">
+            <label for="name">Họ và tên <span class="req">*</span></label>
+            <input class="input" id="name" name="name" placeholder="Phạm Minh Khoa" autocomplete="name">
+            <div class="err-msg"></div>
+          </div>
+          <div class="field">
+            <label for="email">Email <span class="req">*</span></label>
+            <input class="input" id="email" name="email" type="email" placeholder="ban@sv.tinhocportal.vn" autocomplete="email">
+            <div class="err-msg"></div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="password">Mật khẩu <span class="req">*</span></label>
+              <input class="input" id="password" name="password" type="password" placeholder="Tối thiểu 6 ký tự" autocomplete="new-password">
+              <div class="err-msg"></div>
+            </div>
+            <div class="field">
+              <label for="confirm">Nhập lại mật khẩu <span class="req">*</span></label>
+              <input class="input" id="confirm" name="confirm" type="password" placeholder="Giống bên trái" autocomplete="new-password">
+              <div class="err-msg"></div>
+            </div>
+          </div>
+          <div class="field">
+            <label class="switch"><input type="checkbox" id="terms"><span class="track"></span>Tôi đồng ý học nghiêm túc, không nhìn slide rồi quên</label>
+            <div class="err-msg" id="terms-err">Bạn cần đồng ý điều khoản để đăng ký.</div>
+          </div>
+          <button class="btn btn-excel btn-lg" type="submit" style="width:100%" id="reg-btn">Đăng ký & vào học ngay</button>
+        </form>
+        <p class="small mt-3 mb-0">Đã có tài khoản? <a href="login.html"><b>Đăng nhập</b></a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../js/seed.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/auth.js"></script>
+</body>
+</html>

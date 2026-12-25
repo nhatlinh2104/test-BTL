@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kết quả nộp bài — TinHocPortal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232451d8'/%3E%3Ctext x='32' y='44' font-size='34' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="student-submission" data-role="student" data-root="../">
+  <header id="site-nav"></header>
+  <main>
+    <div class="container">
+      <div class="page-head">
+        <nav class="crumbs"><a href="student-dashboard.html">Bảng điều khiển</a> <span>›</span> <span>Kết quả nộp bài</span></nav>
+        <div class="flex-between">
+          <div>
+            <h1>Kết quả nộp bài & phản hồi</h1>
+            <p class="lead">Điểm số, nhận xét của giảng viên và trạng thái từng bài thực hành bạn đã nộp.</p>
+          </div>
+          <a class="btn btn-excel" href="student-practice-do.html">⌨ Làm bài thực hành mới</a>
+        </div>
+      </div>
+
+      <div class="grid grid-3 mt-3" id="sr-stats"></div>
+
+      <div class="table-toolbar mt-3">
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input class="input" id="sr-search" placeholder="Tìm theo tên bài thực hành…">
+        </div>
+        <select class="select" id="sr-status">
+          <option value="all">Tất cả trạng thái</option>
+          <option value="pending">Đang chờ chấm</option>
+          <option value="graded">Đã chấm</option>
+          <option value="rejected">Bị từ chối</option>
+        </select>
+        <select class="select" id="sr-sort">
+          <option value="new">Mới nhất trước</option>
+          <option value="old">Cũ nhất trước</option>
+          <option value="score">Điểm cao nhất</option>
+        </select>
+      </div>
+      <div id="sr-table"></div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../js/seed.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/student-submission.js"></script>
+</body>
+</html>

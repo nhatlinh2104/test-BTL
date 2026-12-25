@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thông báo — TinHocPortal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232451d8'/%3E%3Ctext x='32' y='44' font-size='34' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="notifications" data-role="any" data-root="../">
+  <header id="site-nav"></header>
+  <main>
+    <div class="container" style="max-width:760px">
+      <div class="page-head">
+        <nav class="crumbs"><a href="../index.html">Trang chủ</a> <span>›</span> <span>Thông báo</span></nav>
+        <div class="flex-between">
+          <h1 class="mb-0">Thông báo của bạn</h1>
+          <button class="btn btn-ghost btn-sm" id="mark-all">✓ Đánh dấu tất cả đã đọc</button>
+        </div>
+      </div>
+      <div class="tabs mt-2">
+        <button class="tab-btn on" data-filter="all">Tất cả</button>
+        <button class="tab-btn" data-filter="unread">Chưa đọc <span class="chip chip-danger" id="unread-chip">0</span></button>
+      </div>
+      <div class="card" style="padding:0;overflow:hidden" id="notif-list"></div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../js/seed.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/account.js"></script>
+</body>
+</html>

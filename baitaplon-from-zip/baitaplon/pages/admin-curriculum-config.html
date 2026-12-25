@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cấu hình chương trình học — TinHocPortal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236a3bd8'/%3E%3Ctext x='32' y='44' font-size='34' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="admin-curriculum" data-role="admin" data-root="../">
+  <header id="site-nav"></header>
+  <main>
+    <div class="container-wide">
+      <div class="page-head">
+        <nav class="crumbs"><a href="admin-dashboard.html">Tổng quan</a> <span>›</span> <span>Cấu hình khóa học</span></nav>
+        <div class="flex-between">
+          <div>
+            <h1>Chương trình học & danh mục phần mềm</h1>
+            <p class="lead">Cấu trúc 7 chương của môn Tin học đại cương và danh mục phần mềm văn phòng dùng trong mô phỏng.</p>
+          </div>
+          <button class="btn" style="background:var(--violet);border-color:var(--violet);color:#fff" id="cc-new">+ Thêm mới</button>
+        </div>
+      </div>
+      <div class="tabs mt-3">
+        <button class="tab-btn on" data-tab="chapters" style="--tab-color:var(--word)">🎓 Chương học <span class="chip chip-word" id="cc-n-ch">0</span></button>
+        <button class="tab-btn" data-tab="softwaretitles" style="--tab-color:var(--ppt)">💿 Danh mục phần mềm <span class="chip chip-ppt" id="cc-n-sw">0</span></button>
+      </div>
+      <div class="table-toolbar">
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input class="input" id="cc-search" placeholder="Tìm kiếm…">
+        </div>
+        <select class="select" id="cc-status">
+          <option value="all">Mọi trạng thái</option>
+          <option value="published">Đã xuất bản / Hoạt động</option>
+          <option value="draft">Bản nháp / Ngừng</option>
+        </select>
+      </div>
+      <div id="cc-table"></div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../js/seed.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/admin-curriculum.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phân tích năng lực lớp — TinHocPortal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e04e1b'/%3E%3Ctext x='32' y='44' font-size='34' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="teacher-analysis" data-role="teacher" data-root="../">
+  <header id="site-nav"></header>
+  <main>
+    <div class="container-wide">
+      <div class="page-head">
+        <nav class="crumbs"><a href="teacher-dashboard.html">Tổng quan</a> <span>›</span> <span>Phân tích năng lực</span></nav>
+        <div class="flex-between">
+          <div>
+            <h1>Báo cáo năng lực lớp theo chủ đề</h1>
+            <p class="lead">Điểm trắc nghiệm, điểm thực hành và mức hoàn thành theo từng chương — biết lớp yếu ở đâu để bồi dưỡng đúng chỗ.</p>
+          </div>
+          <select class="select" id="an-chapter" style="width:auto"><option value="all">Tất cả chương</option></select>
+        </div>
+      </div>
+
+      <div class="grid grid-2 mt-3">
+        <div class="card">
+          <div class="card-title"><h3>📊 Điểm trắc nghiệm TB theo chương</h3><span class="small muted">hệ 10</span></div>
+          <div class="bar-chart" id="an-quiz-bars"></div>
+        </div>
+        <div class="card">
+          <div class="card-title"><h3>⌨ Điểm thực hành TB theo chương</h3><span class="small muted">hệ 10</span></div>
+          <div class="bar-chart" id="an-sub-bars"></div>
+        </div>
+      </div>
+
+      <div class="grid mt-2" style="grid-template-columns:340px 1fr" id="an-layout">
+        <div class="card">
+          <div class="card-title"><h3>🧮 Trạng thái bài nộp</h3></div>
+          <div class="flex" style="justify-content:center;gap:22px;flex-wrap:wrap">
+            <div class="donut" id="an-donut"><div class="donut-c"><b id="an-donut-total">0</b><span>bài nộp</span></div></div>
+            <div class="legend" id="an-legend"></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-title"><h3>🏆 Bảng xếp hạng sinh viên</h3><span class="small muted">tổng hợp quiz + thực hành</span></div>
+          <div id="an-students"></div>
+        </div>
+      </div>
+
+      <div class="card mt-2">
+        <div class="card-title"><h3>🎯 Nhận định nhanh</h3></div>
+        <div id="an-insight" class="small"></div>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../js/seed.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/teacher-analysis.js"></script>
+</body>
+</html>

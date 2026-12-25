@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tổng quan giảng viên — TinHocPortal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e04e1b'/%3E%3Ctext x='32' y='44' font-size='34' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="teacher-dashboard" data-role="teacher" data-root="../">
+  <header id="site-nav"></header>
+  <main>
+    <div class="container-wide">
+      <div class="page-head">
+        <nav class="crumbs"><a href="../index.html">Trang chủ</a> <span>›</span> <span>Giảng viên</span> <span>›</span> <span>Tổng quan</span></nav>
+        <h1 id="td-hello">Tổng quan lớp học 🧑‍🏫</h1>
+        <p class="lead">Bài chờ chấm, hoạt động của sinh viên và lối tắt tới các công cụ quản lý nội dung.</p>
+      </div>
+      <div class="grid grid-4 mt-3" id="td-stats"></div>
+      <div class="grid mt-3" style="grid-template-columns:1fr 340px" id="td-layout">
+        <div>
+          <div class="card">
+            <div class="card-title"><h3>📥 Bài nộp đang chờ chấm</h3><a class="btn btn-ppt btn-sm" href="teacher-grading.html">Vào màn hình chấm bài →</a></div>
+            <div id="td-pending"></div>
+          </div>
+          <div class="card mt-2">
+            <div class="card-title"><h3>🕘 Hoạt động gần đây của lớp</h3></div>
+            <div class="timeline" id="td-activity"></div>
+          </div>
+        </div>
+        <aside>
+          <div class="card">
+            <div class="card-title"><h3>⚡ Thao tác nhanh</h3></div>
+            <div class="grid" style="gap:8px">
+              <a class="btn btn-ghost" style="justify-content:flex-start" href="teacher-practice-manage.html?new=1">⌨ Tạo bài thực hành mới</a>
+              <a class="btn btn-ghost" style="justify-content:flex-start" href="teacher-lesson-manage.html?new=1">📘 Soạn bài giảng mới</a>
+              <a class="btn btn-ghost" style="justify-content:flex-start" href="teacher-analysis.html">📊 Xem phân tích năng lực lớp</a>
+            </div>
+          </div>
+          <div class="card mt-2">
+            <div class="card-title"><h3>💬 Góp ý chủ đề từ khách</h3></div>
+            <div id="td-feedback"></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../js/seed.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/teacher-dashboard.js"></script>
+</body>
+</html>

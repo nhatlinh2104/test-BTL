@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chấm bài — TinHocPortal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e04e1b'/%3E%3Ctext x='32' y='44' font-size='34' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="teacher-grading" data-role="teacher" data-root="../">
+  <header id="site-nav"></header>
+  <main>
+    <div class="container-wide">
+      <div class="page-head">
+        <nav class="crumbs"><a href="teacher-dashboard.html">Tổng quan</a> <span>›</span> <span>Chấm bài nộp</span></nav>
+        <h1>Chấm bài thực hành</h1>
+        <p class="lead">Xem chi tiết từng bài nộp — số bước đúng, thời gian, số lần bấm sai — rồi cho điểm và phản hồi. Sinh viên nhận thông báo ngay.</p>
+      </div>
+      <div class="tabs mt-3" id="gr-tabs">
+        <button class="tab-btn on" data-status="pending" style="--tab-color:var(--warn)">⏳ Đang chờ <span class="chip chip-amber" id="gr-n-pending">0</span></button>
+        <button class="tab-btn" data-status="graded" style="--tab-color:var(--ok)">✓ Đã chấm <span class="chip chip-ok" id="gr-n-graded">0</span></button>
+        <button class="tab-btn" data-status="rejected" style="--tab-color:var(--danger)">✗ Từ chối <span class="chip chip-danger" id="gr-n-rejected">0</span></button>
+        <button class="tab-btn" data-status="all">Tất cả</button>
+      </div>
+      <div class="table-toolbar">
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input class="input" id="gr-search" placeholder="Tìm theo sinh viên hoặc tên bài…">
+        </div>
+        <select class="select" id="gr-software"><option value="all">Mọi phần mềm</option></select>
+        <select class="select" id="gr-sort">
+          <option value="new">Mới nộp trước</option><option value="old">Nộp sớm trước</option><option value="slow">Làm lâu nhất</option>
+        </select>
+      </div>
+      <div id="gr-table"></div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../js/seed.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/teacher-grading.js"></script>
+</body>
+</html>
